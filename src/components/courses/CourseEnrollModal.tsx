@@ -154,7 +154,7 @@ export default function CourseEnrollModal({
                 <input
                   type="tel"
                   required
-                  placeholder="+91 98765 43210"
+                  placeholder="Your number"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   className="w-full px-3 py-2 bg-[#F7F3EA]/50 border border-[#D9CFBD] text-[#24211F] text-sm focus:outline-none focus:border-[#B68A3A]"
