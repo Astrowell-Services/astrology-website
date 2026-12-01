@@ -30,15 +30,21 @@ export default function ConsultationHero() {
             transition={{ duration: 0.7, ease: "easeOut" }}
           >
 
+            {/* Eyebrow */}
+            <p className="font-sans text-[0.7rem] tracking-[0.22em] uppercase text-[#B68A3A] font-semibold mb-4 flex items-center gap-2">
+              <span className="inline-block w-4 h-px bg-[#B68A3A]" />
+              <span>ONLINE ASTROLOGY CONSULTATION • KOLKATA &amp; GLOBAL</span>
+            </p>
+
             {/* Main Title */}
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] text-[#24211F] font-normal leading-[1.15] mb-6 tracking-tight">
-              Call Consultation With <br className="hidden sm:inline" />
+              Call Consultation With Best Astrologer In Kolkata <br />
               <span className="text-[#632D3D] italic font-serif">Achariya Debdutta</span>
             </h1>
 
             {/* Exact Body Text */}
             <p className="font-sans text-[0.98rem] sm:text-base text-[#716B63] leading-relaxed mb-8 max-w-2xl font-normal">
-              Welcome to the Call Consultation service by Achariya Debdutta — where ancient Vedic wisdom meets modern convenience. Whether you’re struggling with career, marriage, health, or spiritual blockages, our expert astrologers are here to offer clarity, solutions, and personalized direction over a simple phone call.
+              Welcome to the online astrology consultation service by Achariya Debdutta, a trusted Vedic astrologer in Kolkata — where ancient Jyotish wisdom meets modern convenience. Whether you are facing challenges in career, marriage, health, or spiritual growth, you can talk to our astrologer online or over a simple phone call for clear, personalised direction.
             </p>
 
             {/* Action Buttons */}

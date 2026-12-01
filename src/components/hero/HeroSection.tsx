@@ -55,7 +55,7 @@ export default function HeroSection() {
             className="font-sans text-[1rem] lg:text-[1.05rem] text-[#716B63] leading-relaxed max-w-lg mb-8"
             {...fadeUpProps(0.2)}
           >
-            Personalised Vedic astrology guidance for relationships, career, finance and life&apos;s important decisions.
+            Consult Acharya Debdutta, a trusted Vedic astrologer in Kolkata with 28+ years of experience — offering online astrology consultation and personalised guidance for relationships, career, finance and life&apos;s important decisions.
           </motion.p>
 
           {/* Action Buttons */}

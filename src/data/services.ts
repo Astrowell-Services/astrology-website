@@ -31,7 +31,7 @@ export const services: Service[] = [
     number: "03",
     title: "Call Consultation Services",
     description:
-      "Direct 1-on-1 confidential phone or video consultations with Acharya Debdutta for personalized guidance.",
+      "Book a 1-on-1 online astrology consultation or direct phone appointment to consult our astrologer for confidential, personalised Vedic guidance.",
     href: "/book-astrology-consultation/",
     icon: "phone",
   },

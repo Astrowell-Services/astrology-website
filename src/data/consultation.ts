@@ -137,7 +137,7 @@ export const consultationSteps: ConsultationStep[] = [
     step: "01",
     title: "Book Your Slot",
     description:
-      "Fill out the form on this page or call our helpline to schedule your consultation. Choose your preferred astrologer if needed.",
+      "Fill out the form on this page or call our helpline to book your astrologer appointment in minutes.",
   },
   {
     step: "02",
@@ -155,7 +155,7 @@ export const consultationSteps: ConsultationStep[] = [
     step: "04",
     title: "Get the Call",
     description:
-      "At your scheduled time, you’ll receive a direct call from our expert astrologer. The consultation will last between 15 to 45 minutes, depending on your selected plan.",
+      "At your scheduled time, connect for your astrologer online consultation via direct phone or WhatsApp audio call. Your session lasts 25 to 60 minutes, depending on your selected plan.",
   },
   {
     step: "05",

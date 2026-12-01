@@ -37,7 +37,7 @@ export default function WhyChooseTelephonic() {
             Why Choose a Telephonic Astrology Consultation?
           </h2>
           <p className="font-sans text-[0.95rem] sm:text-base text-[#716B63] leading-relaxed">
-            In today’s fast-paced world, not everyone has the time or access to visit a physical astrologer. Achariya Debdutta bridges this gap with a professional, ethical, and authentic consultation service — available to you from the comfort of your home.
+            Whether you are searching for the best astrologer in Kolkata or seeking a reliable astrologer online consultation from anywhere in the world, not everyone has the time to visit a chamber in person. Recognised among the top astrologers in Kolkata, Achariya Debdutta brings an ethical, accurate, and best-in-class astrology consultation straight to your home.
           </p>
         </div>
 

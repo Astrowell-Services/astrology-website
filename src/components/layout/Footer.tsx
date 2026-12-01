@@ -49,7 +49,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="font-sans text-[0.85rem] text-[#716B63] leading-relaxed max-w-xs mb-6">
-              {astrologer.shortBio} Personalised Vedic astrology guidance delivered with precision, empathy and wisdom.
+              {astrologer.shortBio} Based in Kolkata, offering personalised Vedic astrology consultation online and offline with precision, empathy and wisdom.
             </p>
 
             {/* Social icons */}

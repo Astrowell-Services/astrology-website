@@ -27,18 +27,24 @@ export const faqs: FAQ[] = [
     id: "faq-4",
     question: "How do I book a consultation?",
     answer:
-      "You can book a consultation through the Book a Consultation page. Fill in your details, select a consultation type, choose a date and time that works for you, and submit. You will receive a confirmation shortly after.",
+      "You can easily book an astrologer appointment through our Book a Consultation page or helpline. Fill in your birth details, select your consultation plan, choose a convenient date and time, and submit to receive confirmation shortly after.",
   },
   {
     id: "faq-5",
     question: "Are online consultations available?",
     answer:
-      "Yes. All consultations are available online via phone or video call. Detailed written reports are also available if you prefer a non-live format. Clients from across the world are welcome.",
+      "Yes. You can book an astrology consultation online and talk to our astrologer online via direct phone or WhatsApp audio call. Detailed written reports are also available, and clients from Kolkata, across India, and worldwide are welcome.",
   },
   {
     id: "faq-6",
     question: "What is included in a personalised report?",
     answer:
       "A personalised report includes a detailed analysis of your birth chart, planetary positions, house interpretations, current Dasha period, upcoming transits, and specific insights for the area of life you have chosen (career, relationships, finance, health, etc.).",
+  },
+  {
+    id: "faq-7",
+    question: "Why choose Acharya Debdutta if you are looking for an astrologer in Kolkata?",
+    answer:
+      "With over 28 years of experience in classical Parasara and Jaimini Jyotish and 10,000+ consultations worldwide, Acharya Debdutta is widely trusted by people searching for the best and most experienced astrologer in Kolkata. Whether you prefer a chamber visit or the best astrology consultation online from home, every session offers ethical, confidential, and chart-specific guidance.",
   },
 ];

@@ -43,7 +43,7 @@ export default function LimitedSlotsBanner({ onBookClick }: LimitedSlotsBannerPr
 
             {/* Body */}
             <p className="font-sans text-[0.92rem] sm:text-base text-[#716B63] max-w-2xl mx-auto mb-7 leading-relaxed">
-              Due to the one-on-one nature of this service, we accept limited bookings each day. Book your slot now to avoid delays.
+              Due to the one-on-one nature of each astrology consultation, we accept limited astrologer appointments each day. Book your slot now to talk to our astrologer online or by phone without delay.
             </p>
 
             {/* Button */}
